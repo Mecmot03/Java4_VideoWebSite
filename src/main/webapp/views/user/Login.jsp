@@ -211,7 +211,7 @@
 
             <div class="login-footer-links d-flex justify-content-between mt-2">
                 <a href="#"><i class="bi bi-key me-1"></i>Quên mật khẩu?</a>
-                <a href="#"><i class="bi bi-person-plus me-1"></i>Đăng ký</a>
+                <a href="${ctx}/register"><i class="bi bi-person-plus me-1"></i>Đăng ký</a>
             </div>
 
         </div>

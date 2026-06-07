@@ -17,6 +17,10 @@ public class LoginServlet extends HttpServlet {
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
+        if ("registered".equals(request.getParameter("success"))) {
+            request.setAttribute("success", "Đăng ký tài khoản thành công. Vui lòng đăng nhập.");
+        }
+
         // Xử lý logout
         if (request.getServletPath().equals("/logout")) {
             request.getSession().invalidate();

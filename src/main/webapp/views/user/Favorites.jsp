@@ -20,7 +20,7 @@
 
 <!-- MAIN -->
 <main class="container-lg py-4">
-    <h5 class="section-title mb-4">
+    <h5 class="section-title text-dark mb-4">
         <i class="bi bi-heart-fill me-2 text-danger"></i>Video yêu thích của tôi
     </h5>
 
@@ -72,9 +72,7 @@
 </main>
 
 <!-- FOOTER -->
-<footer class="text-center py-3 mt-4" style="background:#FFD600;">
-    <small class="text-dark fw-semibold">&copy; 2026 Online Entertainment. All rights reserved.</small>
-</footer>
+<jsp:include page="/views/layout/Footer.jsp">
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>

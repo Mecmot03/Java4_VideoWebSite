@@ -45,11 +45,11 @@
                         <c:choose>
                             <c:when test="${not empty currentUser}">
                                 <li><a class="dropdown-item" href="${ctx}/logout"><i class="bi bi-box-arrow-right me-2"></i>Logoff</a></li>
-                                <li><a class="dropdown-item" href="#"><i class="bi bi-pencil-square me-2"></i>Edit Profile</a></li>
+                                <li><a class="dropdown-item" href="${ctx}/profile"><i class="bi bi-pencil-square me-2"></i>Edit Profile</a></li>
                             </c:when>
                             <c:otherwise>
                                 <li><a class="dropdown-item" href="${ctx}/login"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
-                                <li><a class="dropdown-item" href="#"><i class="bi bi-person-plus me-2"></i>Registration</a></li>
+                                <li><a class="dropdown-item" href="${ctx}/register"><i class="bi bi-person-plus me-2"></i>Registration</a></li>
                             </c:otherwise>
                         </c:choose>
                     </ul>
